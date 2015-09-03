@@ -1,0 +1,28 @@
+{
+  "_default": {
+    "manifest_branch": "master-ndk",
+    "manifest_repo_url": "file:///work/src/buildbot-ndk/manifest"
+  },
+  "_site_params": {},
+  "_templates": {},
+  "darwin": {
+    "boards": [],
+    "builder_class_name": "config.builders.ndk_builders.Builder",
+    "host": "darwin"
+  },
+  "linux": {
+    "boards": [],
+    "builder_class_name": "config.builders.ndk_builders.Builder",
+    "host": "linux"
+  },
+  "win32": {
+    "boards": [],
+    "builder_class_name": "config.builders.ndk_builders.Builder",
+    "host": "windows"
+  },
+  "win64": {
+    "boards": [],
+    "builder_class_name": "config.builders.ndk_builders.Builder",
+    "host": "windows64"
+  }
+}
