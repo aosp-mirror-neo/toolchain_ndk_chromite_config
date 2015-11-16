@@ -35,7 +35,7 @@ def make_build(host):
 
 
 def main():
-    manifest_repo_url = 'file:///work/src/buildbot-ndk/manifest'
+    manifest_repo_url = 'https://android.googlesource.com/platform/manifest'
     manifest_branch = 'master-ndk'
 
     config = {
